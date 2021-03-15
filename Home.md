@@ -6,7 +6,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## Wiki(https://github.com/ES2-UFPI/[...])
+## EQUIPE 1 - (https://github.com/ES2-UFPI/[...])
 #### Nome: NOME
 #### Lider Atual: [login_gitHub](https://github.com/[...])
 #### Membros:
@@ -16,7 +16,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 
-## Wiki(https://github.com/ES2-UFPI/[...])
+## EQUIPE 2 - (https://github.com/ES2-UFPI/[...])
 #### Nome: NOME
 #### Lider Atual: [login_gitHub](https://github.com/[...])
 #### Membros:
@@ -26,7 +26,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 
-## Wiki(https://github.com/ES2-UFPI/[...])
+## EQUIPE 3 - (https://github.com/ES2-UFPI/[...])
 #### Nome: NOME
 #### Lider Atual: [login_gitHub](https://github.com/[...])
 #### Membros:
@@ -35,7 +35,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NomeCompleto - [login_gitHub](https://github.com/[...])
 
 
-## Wiki(https://github.com/ES2-UFPI/[...])
+## EQUIPE 4 - (https://github.com/ES2-UFPI/[...])
 #### Nome: NOME
 #### Lider Atual: [login_gitHub](https://github.com/[...])
 #### Membros:
