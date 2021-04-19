@@ -6,13 +6,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## EQUIPE 1 - (https://github.com/ES2-UFPI/[...])
-#### Nome: NOME
-#### Lider Atual: [login_gitHub](https://github.com/[...])
+## EQUIPE 1 - (https://github.com/ES2-UFPI/MiAuDocao)
+#### Nome: MiAuDoção
+#### Lider Atual: [diegowinter](https://github.com/diegowinter)
 #### Membros:
-* NomeCompleto - [login_gitHub](https://github.com/[...])
-* NomeCompleto - [login_gitHub](https://github.com/[...])
-* NomeCompleto - [login_gitHub](https://github.com/[...])
+* Diego Winter - [diegowinter](https://github.com/diegowinter)
+* Hernandes Erick - [hern4ndes](https://github.com/hern4ndes)
+* Leandro Oliveira - [oliveira-leandro826](https://github.com/oliveira-leandro826)
+* Maria Theresa - [MariaTheresa1](https://github.com/MariaTheresa1)
 
 
 
