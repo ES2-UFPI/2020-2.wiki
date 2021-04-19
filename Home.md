@@ -28,12 +28,12 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/e-motion)
 #### Nome: e-motion
-#### Lider Atual: [login_gitHub](https://github.com/SamuelSSan28)
+#### Lider Atual: [SamuelSSan28](https://github.com/SamuelSSan28)
 #### Membros:
-* Arthur Carvalho Basílio - [login_gitHub](https://github.com/basilioarth)
-* Gisele de Sousa Ribeiro - [login_gitHub](https://github.com/giselesousar)
-* Lucas Danillo Barros Paz Soares - [login_gitHub](https://github.com/lucasdanillo)
-* Samuel Santos Araujo - [login_gitHub](https://github.com/SamuelSSan28)
+* Arthur Carvalho Basílio - [basilioarth](https://github.com/basilioarth)
+* Gisele de Sousa Ribeiro - [giselesousar](https://github.com/giselesousar)
+* Lucas Danillo Barros Paz Soares - [lucasdanillo](https://github.com/lucasdanillo)
+* Samuel Santos Araujo - [SamuelSSan28](https://github.com/SamuelSSan28)
 
 
 
