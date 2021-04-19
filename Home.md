@@ -45,4 +45,4 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Michael Lesley de Macedo Barbosa - [michael-zero](https://github.com/michael-zero)
 * Icaro Amorim Lélis Cabral - [icarolelis1](https://github.com/https://github.com/icarolelis1)
 * João Lucas Silva Mota - [joaomota59](https://github.com/joaomota59)
-* NomeCompleto - [login_gitHub](https://github.com/[...])
+* Rodrigo Elyel Costa Batista - [RodrigoElyel](https://github.com/RodrigoElyel)
