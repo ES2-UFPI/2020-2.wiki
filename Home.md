@@ -43,5 +43,5 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Lider Atual: [joaomota59](https://github.com/joaomota59)
 #### Membros:
 * [Michael Lesley de Macedo Barbosa](https://github.com/michael-zero)
-* NomeCompleto - [login_gitHub](https://github.com/[...])
+* [Icaro Amorim Lélis Cabral](https://github.com/https://github.com/icarolelis1)
 * NomeCompleto - [login_gitHub](https://github.com/[...])
