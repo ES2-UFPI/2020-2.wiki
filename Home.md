@@ -39,6 +39,6 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: seuImovel
 #### Lider Atual: [João Lucas Silva Mota](https://github.com/joaomota59)
 #### Membros:
-* Michael Lesley de Macedo Barbosa - (https://github.com/)
+* Michael Lesley de Macedo Barbosa - (https://github.com/michael-zero)
 * NomeCompleto - [login_gitHub](https://github.com/[...])
 * NomeCompleto - [login_gitHub](https://github.com/[...])
