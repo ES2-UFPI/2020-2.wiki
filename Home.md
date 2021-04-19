@@ -26,13 +26,15 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 
-## EQUIPE 3 - (https://github.com/ES2-UFPI/[...])
-#### Nome: NOME
-#### Lider Atual: [login_gitHub](https://github.com/[...])
+## EQUIPE 3 - (https://github.com/ES2-UFPI/e-motion)
+#### Nome: e-motion
+#### Lider Atual: [login_gitHub](https://github.com/SamuelSSan28)
 #### Membros:
-* NomeCompleto - [login_gitHub](https://github.com/[...])
-* NomeCompleto - [login_gitHub](https://github.com/[...])
-* NomeCompleto - [login_gitHub](https://github.com/[...])
+* Arthur Carvalho Basílio - [login_gitHub](https://github.com/basilioarth)
+* Gisele de Sousa Ribeiro - [login_gitHub](https://github.com/giselesousar)
+* Lucas Danillo Barros Paz Soares - [login_gitHub](https://github.com/lucasdanillo)
+* Samuel Santos Araujo - [login_gitHub](https://github.com/SamuelSSan28)
+
 
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/seuImovel)
