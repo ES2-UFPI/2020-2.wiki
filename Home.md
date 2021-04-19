@@ -37,7 +37,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/seuImovel)
 #### Nome: seuImovel
-#### Lider Atual: [login_gitHub](https://github.com/joaomota59)
+#### Lider Atual: [João Lucas Silva Mota](https://github.com/joaomota59)
 #### Membros:
 * NomeCompleto - [login_gitHub](https://github.com/[...])
 * NomeCompleto - [login_gitHub](https://github.com/[...])
