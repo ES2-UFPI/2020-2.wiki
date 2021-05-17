@@ -46,3 +46,12 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Icaro Amorim Lélis Cabral - [icarolelis1](https://github.com/icarolelis1)
 * João Lucas Silva Mota - [joaomota59](https://github.com/joaomota59)
 * Rodrigo Elyel Costa Batista - [RodrigoElyel](https://github.com/RodrigoElyel)
+
+
+## EQUIPE 6 - (https://github.com/ES2-UFPI/Grupo6)
+#### Nome: Brechonline
+#### Lider Atual: [heldersrvio](https://github.com/heldersrvio)
+#### Membros:
+* Bruno Felipe da Silva Celestino - [bruno743](https://github.com/bruno743)
+* Helder de Melo Sérvio Filho - [heldersrvio](https://github.com/heldersrvio)
+* Uriel Pinheiro Mori - [Mori-Uri](https://github.com/Mori-Uri)
