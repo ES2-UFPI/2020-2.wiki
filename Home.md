@@ -49,6 +49,16 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Rodrigo Elyel Costa Batista - [RodrigoElyel](https://github.com/RodrigoElyel)
 
 
+## EQUIPE 5 - (https://github.com/ES2-UFPI/Bando-Contra)
+#### Nome: Bando-Contra
+#### Líder Atual: [abaeta](https://github.com/abaeta)
+#### Membros:
+* Anderson Geraldo de Carvalho Baêta - [abaeta](https://github.com/abaeta)
+* Carlos Eduardo de Santana Bastos - [eduardocesb](https://github.com/eduardocesb)
+* Francisco Jair de Oliveira Neres - [Francisco-Jair](https://github.com/Francisco-Jair)
+* Pedro Antonio Fernandes da Silva - [PedroAntonioFS](https://github.com/PedroAntonioFS)
+
+
 ## EQUIPE 6 - (https://github.com/ES2-UFPI/Grupo6)
 #### Nome: Brechonline
 #### Lider Atual: [heldersrvio](https://github.com/heldersrvio)
