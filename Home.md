@@ -17,13 +17,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 
-## EQUIPE 2 - (https://github.com/ES2-UFPI/[...])
-#### Nome: NOME
-#### Lider Atual: [login_gitHub](https://github.com/[...])
+## EQUIPE 2 - (https://github.com/ES2-UFPI/JOBi)
+#### Nome: JOBi
+#### Lider Atual: [PedroLucca](https://github.com/PedroLucca)
 #### Membros:
-* NomeCompleto - [login_gitHub](https://github.com/[...])
-* NomeCompleto - [login_gitHub](https://github.com/[...])
-* NomeCompleto - [login_gitHub](https://github.com/[...])
+* Mizael Gonçalves - [mizaelgoonfs](https://github.com/mizaelgoonfs)
+* Naum Celestino - [NaumCS](https://github.com/NaumCS)
+* Manasses Silva - [manassesss](https://github.com/manassesss)
+* Pedro Lucca - [PedroLucca](https://github.com/PedroLucca)
 
 
 
