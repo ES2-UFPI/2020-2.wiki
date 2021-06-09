@@ -61,7 +61,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 6 - (https://github.com/ES2-UFPI/Grupo6)
 #### Nome: Brechonline
-#### Lider Atual: [heldersrvio](https://github.com/heldersrvio)
+#### Lider Atual: [bruno743](https://github.com/bruno743)
 #### Membros:
 * Bruno Felipe da Silva Celestino - [bruno743](https://github.com/bruno743)
 * Helder de Melo Sérvio Filho - [heldersrvio](https://github.com/heldersrvio)
