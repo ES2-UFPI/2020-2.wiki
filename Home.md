@@ -8,7 +8,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 1 - (https://github.com/ES2-UFPI/MiAuDocao)
 #### Nome: MiAuDoção
-#### Lider Atual: [hern4ndes](https://github.com/hern4ndes)
+#### Lider Atual: [MariaTheresa1](https://github.com/MariaTheresa1)
 #### Membros:
 * Diego Winter - [diegowinter](https://github.com/diegowinter)
 * Hernandes Erick - [hern4ndes](https://github.com/hern4ndes)
