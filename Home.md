@@ -41,7 +41,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/seuImovel)
 #### Nome: seuImovel
-#### Lider Atual: [michael-zero](https://github.com/michael-zero)
+#### Lider Atual: [RodrigoElyel](https://github.com/RodrigoElyel)
 #### Membros:
 * Michael Lesley de Macedo Barbosa - [michael-zero](https://github.com/michael-zero)
 * Icaro Amorim Lélis Cabral - [icarolelis1](https://github.com/icarolelis1)
