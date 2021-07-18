@@ -19,7 +19,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/JOBi)
 #### Nome: JOBi
-#### Lider Atual: [mizaelgoonfs](https://github.com/mizaelgoonfs)
+#### Lider Atual: [manassesss](https://github.com/manassesss)
 #### Membros:
 * Mizael Gonçalves - [mizaelgoonfs](https://github.com/mizaelgoonfs)
 * Naum Celestino - [NaumCS](https://github.com/NaumCS)
