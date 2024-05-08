@@ -29,9 +29,9 @@
 ## Papéis
 | Papel | Nome |
 |:---|:---|
-| Desenvolvedor e Avaliador |[Carlos Daniel](https://github.com/carlosdac)|
-| Desenvolvedor e Avaliador |[Daniel Dantas](https://github.com/DanielDantasL)|
-| Desenvolvedor e Avaliador |[Estevam Amorim](https://github.com/EstevamAmorim)|
+| Dono do Produto, Desenvolvedor e Revisor|[Carlos Daniel](https://github.com/carlosdac)|
+| Desenvolvedor e Revisor|[Daniel Dantas](https://github.com/DanielDantasL)|
+| Desenvolvedor e Revisor|[Estevam Amorim](https://github.com/EstevamAmorim)|
 
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
